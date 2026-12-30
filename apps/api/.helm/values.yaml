@@ -1,0 +1,4 @@
+image: api:local
+replicas: 1
+secretName: ''
+migrate: false

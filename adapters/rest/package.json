@@ -1,0 +1,29 @@
+{
+  "name": "@starter/rest",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "@starter/request-scope": "workspace:*",
+    "cockatiel": "catalog:",
+    "undici": "catalog:"
+  },
+  "devDependencies": {
+    "@starter/testing": "workspace:*",
+    "@starter/tsconfig": "workspace:*",
+    "@types/jest": "catalog:",
+    "@types/node": "catalog:",
+    "jest": "catalog:",
+    "ts-jest": "catalog:",
+    "typescript": "catalog:"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "jest --runInBand"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ]
+}

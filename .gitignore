@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.turbo/
+*.tsbuildinfo
+coverage/
+junit.xml
+.env*
+!.env.example
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.pem
+*.key

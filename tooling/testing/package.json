@@ -1,0 +1,9 @@
+{
+  "name": "@starter/testing",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "jest-junit": "catalog:"
+  },
+  "main": "index.cjs"
+}

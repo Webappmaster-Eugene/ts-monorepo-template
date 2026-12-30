@@ -1,0 +1,27 @@
+{
+  "name": "ts-monorepo-template",
+  "private": true,
+  "packageManager": "pnpm@10.34.10",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "test": "node --test scripts/*.test.mjs && turbo run test",
+    "test:integration": "turbo run test:integration",
+    "lint": "eslint apps libs adapters ui tooling",
+    "lint:fix": "eslint apps libs adapters ui tooling --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm build"
+  },
+  "devDependencies": {
+    "@starter/lint": "workspace:*",
+    "eslint": "catalog:",
+    "prettier": "catalog:",
+    "turbo": "catalog:",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@starter/lint",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "eslint-plugin-react-hooks": "catalog:",
+    "typescript-eslint": "catalog:"
+  },
+  "main": "index.cjs"
+}

@@ -1,0 +1,54 @@
+{
+  "name": "api",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "@nestjs/common": "catalog:",
+    "@nestjs/config": "catalog:",
+    "@nestjs/core": "catalog:",
+    "@nestjs/cqrs": "catalog:",
+    "@nestjs/platform-express": "catalog:",
+    "@nestjs/schedule": "catalog:",
+    "@nestjs/swagger": "catalog:",
+    "@starter/protocol": "workspace:*",
+    "@starter/relational": "workspace:*",
+    "@starter/request-scope": "workspace:*",
+    "@starter/status": "workspace:*",
+    "@starter/telemetry": "workspace:*",
+    "@starter/web": "workspace:*",
+    "class-transformer": "catalog:",
+    "class-validator": "catalog:",
+    "express": "catalog:",
+    "pg": "catalog:",
+    "reflect-metadata": "catalog:",
+    "rxjs": "catalog:",
+    "typeorm": "catalog:"
+  },
+  "devDependencies": {
+    "@starter/testing": "workspace:*",
+    "@starter/tsconfig": "workspace:*",
+    "@types/express": "catalog:",
+    "@types/jest": "catalog:",
+    "@types/node": "catalog:",
+    "jest": "catalog:",
+    "ts-jest": "catalog:",
+    "ts-node": "catalog:",
+    "typescript": "catalog:"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "jest --runInBand",
+    "dev": "node --watch -r ts-node/register src/main.ts",
+    "start": "node dist/main.js",
+    "test:integration": "jest --config jest.integration.cjs --runInBand",
+    "migration:run": "typeorm migration:run -d dist/core/database.js",
+    "migration:revert": "typeorm migration:revert -d dist/core/database.js",
+    "migration:check": "typeorm migration:generate --check -d dist/core/database.js unused",
+    "migration:generate": "typeorm migration:generate -d dist/core/database.js"
+  },
+  "main": "dist/main.js",
+  "files": [
+    "dist"
+  ]
+}
